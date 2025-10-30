@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Créer un compte</h2>
+        <form method="post">
+            <label>Nom d'utilisateur :</label>
+            <input type="text" name="username" required>
+
+            <label>Mot de passe :</label>
+            <input type="password" name="password" required>
+
+            <button type="submit" class="btn">S'inscrire</button>
+        </form>
+        <a href="/" class="link">Retour à l'accueil</a>
+    </div>
+</body>
+</html>
